@@ -1,0 +1,9 @@
+pytest
+pytest-cov
+pytest-docker
+pytest-dependency
+pytest-order
+so3g
+thola-snmpsim
+pytest-twisted
+http-server-mock
